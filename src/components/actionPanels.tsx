@@ -164,6 +164,7 @@ export const PagingSection = (props: { paging: PagingProps }) => {
         <Action
           title="First Page"
           icon={Icon.ChevronUp}
+          // eslint-disable-next-line @raycast/prefer-common-shortcut -- Common.MoveUp is ⌘⌥↑ (Raycast docs); this keeps ⌘⇧↑.
           shortcut={{ modifiers: ["cmd", "shift"], key: "arrowUp" }}
           onAction={() => paging.goToPage(0)}
         />
@@ -172,6 +173,7 @@ export const PagingSection = (props: { paging: PagingProps }) => {
         <Action
           title="Last Page"
           icon={Icon.ChevronDown}
+          // eslint-disable-next-line @raycast/prefer-common-shortcut -- Common.MoveDown is ⌘⌥↓ (Raycast docs); this keeps ⌘⇧↓.
           shortcut={{ modifiers: ["cmd", "shift"], key: "arrowDown" }}
           onAction={() => paging.goToPage(paging.totalPages - 1)}
         />
@@ -837,7 +839,7 @@ export function OutdatedActionSections(
           <Action.CopyToClipboard
             title="Copy Upgrade Command"
             content={brewUpgradeCommand(outdated)}
-            shortcut={{ modifiers: ["cmd", "opt"], key: "c" }}
+            shortcut={Keyboard.Shortcut.Common.CopyName}
           />
           <Action
             title={`Run Upgrade in ${terminalName}`}
@@ -938,7 +940,7 @@ export function UpgradingActionPanel(props: {
         <Action.CopyToClipboard
           title="Copy Upgrade Command"
           content={brewUpgradeCommand(props.outdated)}
-          shortcut={{ modifiers: ["cmd", "opt"], key: "c" }}
+          shortcut={Keyboard.Shortcut.Common.CopyName}
         />
       )}
     </ActionPanel>

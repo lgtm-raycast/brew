@@ -453,7 +453,7 @@ function PreviewCopyActions(props: {
       <Action.CopyToClipboard
         title={`Copy ${props.verb} Command`}
         content={props.command}
-        shortcut={{ modifiers: ["cmd", "opt"], key: "c" }}
+        shortcut={Keyboard.Shortcut.Common.CopyName}
       />
       {!props.isLoading && !props.omitRawCopy && (
         <Action.CopyToClipboard title="Copy Raw Output" content={props.raw} shortcut={Keyboard.Shortcut.Common.Copy} />

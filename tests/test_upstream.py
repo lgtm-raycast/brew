@@ -8,11 +8,11 @@ from io import BytesIO
 from pathlib import Path
 from typing import Any
 
-import pytest
+import pytest  # pylint: disable=import-error
 
-# The quality image omits test-only dependencies; tracker CI installs and exercises assertpy.
+# The quality image omits test-only dependencies (pytest, assertpy); tracker CI installs and exercises them.
 from assertpy import assert_that  # pylint: disable=import-error
-from pytest import MonkeyPatch
+from pytest import MonkeyPatch  # pylint: disable=import-error
 
 from scripts.upstream import github, intake
 from scripts.upstream.github import GitHub, GitHubError

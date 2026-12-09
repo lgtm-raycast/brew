@@ -95,6 +95,7 @@ function AllServicesSection(props: { mutate: ServicesMutate }) {
         action="start"
         name={ALL_SERVICES}
         icon={Icon.Play}
+        // eslint-disable-next-line @raycast/prefer-common-shortcut -- Common.Duplicate is ⌘D (Raycast docs) and this is Start All, not Duplicate.
         shortcut={{ modifiers: ["cmd", "shift"], key: "s" }}
         mutate={props.mutate}
       />

@@ -109,6 +109,12 @@ and source-map-js 1.2.2. Prettier was updated to the supported 3.9 series so lin
 upstream dependencies were retained. The adopt test fixtures use a nonexistent app directory so installed Mac apps
 cannot change their outcome.
 
+TypeScript 7 runs side by side with the TypeScript 6 API. typescript-eslint (8.75, peer range `<6.1.0`) refuses to load
+under TypeScript 7, so the `overrides` in `package.json` resolve `typescript` to `@typescript/typescript6` for
+typescript-eslint and the packages it loads (`ts-api-utils`, `@typescript-eslint/*`) only. Everything else, including
+`tsc`, uses TypeScript 7. Remove these overrides once typescript-eslint supports TypeScript 7 (tracked in
+typescript-eslint/typescript-eslint#10940).
+
 ## Raycast CI compatibility
 
 Raycast's CLI checks for `package-lock.json` only when `CI=true`; that check assumes the Store's npm packaging workflow.

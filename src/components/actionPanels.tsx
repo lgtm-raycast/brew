@@ -164,7 +164,8 @@ export const PagingSection = (props: { paging: PagingProps }) => {
         <Action
           title="First Page"
           icon={Icon.ChevronUp}
-          shortcut={Keyboard.Shortcut.Common.MoveUp}
+          // eslint-disable-next-line @raycast/prefer-common-shortcut -- Common.MoveUp is ⌘⌥↑ (Raycast docs); this keeps ⌘⇧↑.
+          shortcut={{ modifiers: ["cmd", "shift"], key: "arrowUp" }}
           onAction={() => paging.goToPage(0)}
         />
       )}
@@ -172,7 +173,8 @@ export const PagingSection = (props: { paging: PagingProps }) => {
         <Action
           title="Last Page"
           icon={Icon.ChevronDown}
-          shortcut={Keyboard.Shortcut.Common.MoveDown}
+          // eslint-disable-next-line @raycast/prefer-common-shortcut -- Common.MoveDown is ⌘⌥↓ (Raycast docs); this keeps ⌘⇧↓.
+          shortcut={{ modifiers: ["cmd", "shift"], key: "arrowDown" }}
           onAction={() => paging.goToPage(paging.totalPages - 1)}
         />
       )}

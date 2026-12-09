@@ -164,7 +164,7 @@ export const PagingSection = (props: { paging: PagingProps }) => {
         <Action
           title="First Page"
           icon={Icon.ChevronUp}
-          shortcut={{ modifiers: ["cmd", "shift"], key: "arrowUp" }}
+          shortcut={Keyboard.Shortcut.Common.MoveUp}
           onAction={() => paging.goToPage(0)}
         />
       )}
@@ -172,7 +172,7 @@ export const PagingSection = (props: { paging: PagingProps }) => {
         <Action
           title="Last Page"
           icon={Icon.ChevronDown}
-          shortcut={{ modifiers: ["cmd", "shift"], key: "arrowDown" }}
+          shortcut={Keyboard.Shortcut.Common.MoveDown}
           onAction={() => paging.goToPage(paging.totalPages - 1)}
         />
       )}
@@ -837,7 +837,7 @@ export function OutdatedActionSections(
           <Action.CopyToClipboard
             title="Copy Upgrade Command"
             content={brewUpgradeCommand(outdated)}
-            shortcut={{ modifiers: ["cmd", "opt"], key: "c" }}
+            shortcut={Keyboard.Shortcut.Common.CopyName}
           />
           <Action
             title={`Run Upgrade in ${terminalName}`}
@@ -938,7 +938,7 @@ export function UpgradingActionPanel(props: {
         <Action.CopyToClipboard
           title="Copy Upgrade Command"
           content={brewUpgradeCommand(props.outdated)}
-          shortcut={{ modifiers: ["cmd", "opt"], key: "c" }}
+          shortcut={Keyboard.Shortcut.Common.CopyName}
         />
       )}
     </ActionPanel>

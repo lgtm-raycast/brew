@@ -95,7 +95,7 @@ function AllServicesSection(props: { mutate: ServicesMutate }) {
         action="start"
         name={ALL_SERVICES}
         icon={Icon.Play}
-        shortcut={{ modifiers: ["cmd", "shift"], key: "s" }}
+        shortcut={Keyboard.Shortcut.Common.Duplicate}
         mutate={props.mutate}
       />
       <ServiceActionItem

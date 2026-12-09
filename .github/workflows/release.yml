@@ -17,7 +17,7 @@ jobs:
       pull-requests: write
   validate:
     needs: checks
-    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-test-node.yml@8f0fd9339df5d30a529aa572ceb51345b8be33a0 # v0.79.2
+    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-test-node.yml@f036fe81da14f3171288374521514051fe78ea67 # v0.119.1
     permissions:
       actions: read
       contents: read
@@ -38,7 +38,7 @@ jobs:
       egress-preset: quality
   publish:
     needs: validate
-    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-github-release.yml@8f0fd9339df5d30a529aa572ceb51345b8be33a0 # v0.79.2
+    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-github-release.yml@f036fe81da14f3171288374521514051fe78ea67 # v0.119.1
     permissions:
       actions: read
       contents: write

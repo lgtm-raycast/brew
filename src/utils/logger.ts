@@ -12,6 +12,8 @@ import { Logger } from "@chrismessina/raycast-logger";
  */
 export const logger = new Logger({
   prefix: "[Brew]",
+  // Standard redaction stopped masking email addresses in raycast-logger 2.0.0.
+  enableRedaction: "strict",
 });
 
 /**

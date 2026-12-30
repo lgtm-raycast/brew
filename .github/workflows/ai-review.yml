@@ -11,7 +11,7 @@ jobs:
   ai-review:
     if: >-
       github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.draft == false
-    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-ai-review.yml@78ec905389d93b8f0140e724b392b1362bf1f535 # v0.131.0
+    uses: lgtm-hq/lgtm-ci/.github/workflows/reusable-ai-review.yml@cb1e72832766e57d03440b666c40aba5cb6d3111 # v0.132.0
     permissions:
       contents: read
       pull-requests: read
